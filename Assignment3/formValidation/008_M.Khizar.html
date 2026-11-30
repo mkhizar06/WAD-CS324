@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Property inquiry and consultation form for Khizar Real Estate & Builders.">
+    <title>Property Inquiry | Khizar Real Estate & Builders</title>
+    <link rel="stylesheet" href="008_M.Khizar.css">
+    <script src="008_M.Khizar.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Khizar Real Estate and Builders home">
+            <span class="brand-mark" aria-hidden="true">K</span>
+            <span class="brand-name">KHIZAR <span>REAL ESTATE &amp; BUILDERS</span></span>
+        </a>
+        <a class="header-link" href="#inquiry-form">Request a consultation</a>
+    </header>
+
+    <main class="page-shell">
+        <section class="intro">
+            <p class="eyebrow">LET'S FIND YOUR NEXT PROPERTY</p>
+            <h1>Tell us what<br><span>you're looking for.</span></h1>
+            <p class="intro-copy">Share a few details and our property team will help you take the next step with confidence.</p>
+            <div class="trust-note">
+                <span class="trust-icon" aria-hidden="true">✓</span>
+                <span>Personal guidance. Clear advice. Better property decisions.</span>
+            </div>
+        </section>
+
+        <section class="form-card" aria-labelledby="form-title">
+            <div class="form-heading">
+                <div>
+                    <p class="eyebrow">PROPERTY ENQUIRY</p>
+                    <h2 id="form-title">Your requirements</h2>
+                </div>
+                <span class="required-note"><span aria-hidden="true">*</span> Required fields</span>
+            </div>
+
+            <form id="propertyInquiryForm" novalidate>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullName">Full name <span>*</span></label>
+                        <input type="text" id="fullName" name="fullName" placeholder="e.g. Mohammad Khizar" autocomplete="name" required minlength="3">
+                        <small class="field-hint">Enter your name (at least 3 characters).</small>
+                        <small class="error-message" id="fullNameError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email address <span>*</span></label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                        <small class="field-hint">We will use this to contact you.</small>
+                        <small class="error-message" id="emailError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Mobile number <span>*</span></label>
+                        <input type="tel" id="phone" name="phone" placeholder="03XXXXXXXXX or +923XXXXXXXXX" autocomplete="tel" required>
+                        <small class="field-hint">Use a Pakistani mobile number.</small>
+                        <small class="error-message" id="phoneError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Estimated budget (PKR) <span>*</span></label>
+                        <input type="number" id="budget" name="budget" placeholder="e.g. 15000000" min="1000000" max="1000000000" step="50000" required>
+                        <small class="field-hint">Enter an amount from PKR 1 million to 1 billion.</small>
+                        <small class="error-message" id="budgetError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="propertyType">Property type <span>*</span></label>
+                        <select id="propertyType" name="propertyType" required>
+                            <option value="">Select a property type</option>
+                            <option value="house">House</option>
+                            <option value="apartment">Apartment</option>
+                            <option value="plot">Residential plot</option>
+                            <option value="commercial">Commercial property</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <small class="error-message" id="propertyTypeError"></small>
+                    </div>
+
+                    <fieldset class="form-group choice-group">
+                        <legend>What would you like to do? <span>*</span></legend>
+                        <div class="choice-options">
+                            <label class="choice"><input type="radio" name="purpose" value="buy"> <span>Buy</span></label>
+                            <label class="choice"><input type="radio" name="purpose" value="rent"> <span>Rent</span></label>
+                            <label class="choice"><input type="radio" name="purpose" value="sell"> <span>Sell</span></label>
+                        </div>
+                        <small class="error-message" id="purposeError"></small>
+                    </fieldset>
+
+                    <div class="form-group full-width">
+                        <label for="message">Additional requirements <span class="optional">(optional)</span></label>
+                        <textarea id="message" name="message" rows="4" placeholder="Preferred location, size, timeline, or any other details..."></textarea>
+                    </div>
+
+                    <div class="form-group full-width consent-group">
+                        <label class="choice consent-choice">
+                            <input type="checkbox" id="contactConsent" name="contactConsent" required>
+                            <span>I agree that Khizar Real Estate &amp; Builders may contact me about this enquiry. <b>*</b></span>
+                        </label>
+                        <small class="error-message" id="contactConsentError"></small>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="submit-button">Submit enquiry <span aria-hidden="true">→</span></button>
+                    <p class="privacy-note">Your information is provided for this enquiry only.</p>
+                </div>
+                <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="currentYear">2026</span> Khizar Real Estate &amp; Builders. All rights reserved.</p>
+        <p>Property inquiry &amp; consultation</p>
+    </footer>
+</body>
+</html>
